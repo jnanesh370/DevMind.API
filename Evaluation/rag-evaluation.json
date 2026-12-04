@@ -1,0 +1,12 @@
+[
+  {
+    "question": "What is ASP.NET Core?",
+    "expectedAnswer": "ASP.NET Core is a cross-platform framework developed by Microsoft. It is used to build modern web applications and REST APIs.",
+    "expectedKeywords": [ "cross-platform", "Microsoft", "web applications", "REST APIs" ]
+  },
+  {
+    "question": "What is dependency injection?",
+    "expectedAnswer": "Dependency injection helps developers manage application dependencies. It improves code maintainability and testability.",
+    "expectedKeywords": [ "dependencies", "maintainability", "testability" ]
+  }
+]

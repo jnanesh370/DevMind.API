@@ -1,0 +1,6 @@
+@DevMind.API_HostAddress = http://localhost:5089
+
+GET {{DevMind.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
